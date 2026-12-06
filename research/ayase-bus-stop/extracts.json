@@ -1,0 +1,26 @@
+{"title":"綾瀬バス停","question":"「綾瀬バス停」とはどこのことか（東名高速の綾瀬バスストップ／足立区の綾瀬駅／綾瀬市内）。路線・経緯・位置づけを原文でたどる。","stopped":"調査の論点の全部に原文の場所が付いた（1周目まで。論点5は一部のみ）",
+"claims":[
+{"claim":"1. 知見はどこに集まっているか","status":"一部のみ","note":"Wikipedia と文春オンラインが中心。バス愛好家のサイトや動画は見つかっていない",
+ "quotes":[{"file":"bunshun-2024-ayase-p1.md","line":25,"text":"東名高速道路を駆けていると、「綾瀬バス停」なる場所を通り過ぎる。","mark":"〔本人〕"}]},
+{"claim":"2. 「綾瀬バス停」はどこか","status":"根拠あり","note":"渋滞情報の「綾瀬バス停」は東名の綾瀬バスストップ。足立区の綾瀬駅とは別の場所",
+ "quotes":[
+ {"file":"wikipedia-ja-2026-ayase-smart-ic.md","line":185,"text":"「綾瀬バス停」はこの綾瀬バスストップのことを指す。","mark":"〔まとめ〕"},
+ {"file":"wikipedia-ja-2026-ayase-smart-ic.md","line":181,"text":"バス事業者では東名綾瀬（とうめいあやせ）という名称で案内している。","mark":"〔まとめ〕"},
+ {"file":"bunshun-2024-ayase-p1.md","line":33,"text":"綾瀬駅があるのは東京の東、東京都足立区。いっぽう、綾瀬バス停は神奈川県の中央部、神奈川県綾瀬市にある。","mark":"〔本人〕"},
+ {"file":"wikipedia-ja-2026-ayase-station.md","line":1702,"text":"駅高架下に","mark":"〔まとめ〕"}]},
+{"claim":"3. いつどんな経緯で今の形になったか","status":"根拠あり",
+ "quotes":[
+ {"file":"wikipedia-ja-2026-ayase-smart-ic.md","line":190,"text":"開設","mark":"〔まとめ〕"},
+ {"file":"wikipedia-ja-2026-ayase-station.md","line":1762,"text":"綾瀬駅東口駅前交通広場が供用開始され、駅前通り沿いにあった停留所群は全て交通広場内に集約された","mark":"〔まとめ〕"}]},
+{"claim":"4. 地域の交通の中での位置づけと課題","status":"根拠あり",
+ "quotes":[
+ {"file":"bunshun-2024-ayase-p1.md","line":25,"text":"最近ではそうでもなくなったようだが、渋滞の名所として有名。","mark":"〔本人〕"},
+ {"file":"wikipedia-ja-2026-ayase-smart-ic.md","line":185,"text":"渋滞地帯は約4 kmほど東京方面にある","mark":"〔まとめ〕"},
+ {"file":"wikipedia-ja-2026-yamato-tunnel.md","line":147,"text":"トンネル付近が緩やかな下り坂から上り坂となっている場所（サグ）であること","mark":"〔まとめ〕"},
+ {"file":"wikipedia-ja-2026-ayase-city.md","line":1411,"text":"市内には鉄道駅が無いため、路線バス網が発達しており、市外の駅などに向かうバス路線がある。","mark":"〔まとめ〕"},
+ {"file":"chisou-2026-adachi-kinmirai.txt","line":9,"end":10,"text":"2023年4月に125系…統あったバス路線は3年間で102系統まで減少。","mark":"〔公式〕"}]},
+{"claim":"5. 路線・時刻・計画の一次資料は読めるか","status":"一部のみ","note":"綾瀬市の都市交通計画は国交省の業務概要のみ取得。事業者の時刻表は未取得",
+ "quotes":[{"file":"wikipedia-ja-2026-ayase-smart-ic.md","line":208,"text":"東名綾瀬バス停 「綾瀬市役所行」","mark":"〔まとめ〕"}]}
+],
+"disagreements":[],
+"unreached":["事業者の時刻表・停留所ページ（ジョルダン）— プロキシ 403／302 で未取得","綾瀬市の総合都市交通計画の本文 — 国交省の業務概要のみ","東名の綾瀬付近の渋滞統計の一次資料（国交省 渋滞ワーストランキング・NEXCO 中日本の拡幅発表）— Wikipedia の脚注にあるが未取得","バス愛好家のサイト・前面展望などの動画 — 0件"]}
