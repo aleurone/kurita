@@ -40,7 +40,7 @@
 | 〔まとめ〕Wikipedia 大和トンネル | wikipedia-ja-2026-yamato-tunnel.md | https://ja.wikipedia.org/wiki/大和トンネル | 1周・後ろへ（スマートIC の項から） |
 | 〔まとめ〕Wikipedia 綾瀬駅 | wikipedia-ja-2026-ayase-station.md | https://ja.wikipedia.org/wiki/綾瀬駅 | 1周・検索役A |
 | 〔まとめ〕Wikipedia 綾瀬市 | wikipedia-ja-2026-ayase-city.md | https://ja.wikipedia.org/wiki/綾瀬市 | 1周 |
-| 〔本人〕文春オンライン 鼠入昌史「ナゾの綾瀬バス停付近渋滞の町」1・2頁（2024-05-05） | bunshun-2024-ayase-p1.md, bunshun-ayase-no-station.md | https://bunshun.jp/articles/-/70568 | 1周・検索役B |
+| 〔本人〕文春オンライン 鼠入昌史「ナゾの綾瀬バス停付近渋滞の町」1〜6頁（2024-05-05） | bunshun-2024-ayase-p1.md, bunshun-ayase-no-station.md（2頁）, bunshun-2024-ayase-p3〜p6.md | https://bunshun.jp/articles/-/70568 | 1周・検索役B |
 | 〔公式〕内閣府 足立区 自動運転実装事業（短い資料） | chisou-2026-adachi-kinmirai.pdf/.txt | https://www.chisou.go.jp/tiiki/kinmirai/pdf/2603_adachi.pdf | 1周・検索役A |
 | 〔公式〕国交省 綾瀬市 都市交通計画 業務概要（令和5・6年度）（未読） | mlit-ayase-toshikotsu-r5/.r6 .pdf/.txt | https://www.mlit.go.jp/toshi/tosiko/content/001756070.pdf | 1周・検索役B |
 | 〔公式〕警視庁 綾瀬・北綾瀬周辺地区 交通安全特定事業計画（未読） | keishicho-2025-ayase-kitaayase-kotsuanzen.pdf/.txt | https://www.keishicho.metro.tokyo.lg.jp/kotsu/hairyo/barrier01.files/0610.pdf | 1周・検索役A |
