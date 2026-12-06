@@ -1,0 +1,187 @@
+{
+ "title": "崇教真光",
+ "question": "崇教真光とはどういう宗教団体か。成り立ち・教え（真光の業）・組織と海外展開、研究者や外部からの論じられ方を原文でたどる。",
+ "stopped": "調査の論点の全部に原文の場所が付いた（1周目まで。論点4・6は一部のみ）",
+ "claims": [
+  {
+   "claim": "1. 知見はどこに集まっているか（媒体・言語圏）",
+   "status": "根拠あり",
+   "note": "Swift が先行研究を英語・日本語・仏語に分けて挙げている",
+   "quotes": [
+    {
+     "file": "swift-2019-touching-conversion.txt",
+     "line": 477,
+     "end": 480,
+     "text": "It has been the subject of two monographs in English (Davis 1980; McVeigh 1997), an unpublished PhD dissertation (Miyanaga 1983), as well as – just recently – a full-length study in French (Louveau 2013).",
+     "ja": "英語の単著が2冊（Davis 1980、McVeigh 1997）、未公刊の博士論文（Miyanaga 1983）、そして最近は仏語の長篇研究（Louveau 2013）がある。",
+     "mark": "〔論文〕"
+    },
+    {
+     "file": "swift-2019-touching-conversion.txt",
+     "line": 480,
+     "end": 481,
+     "text": "There is an edited volume of contributions in Japanese which covers…different aspects of the organization (Knecht and Hatanaka 1993)",
+     "ja": "教団のさまざまな面を扱う日本語の論集がある（Knecht・畑中 1993）。",
+     "mark": "〔論文〕"
+    }
+   ]
+  },
+  {
+   "claim": "2. 成り立ち：開祖の死後の分裂と崇教真光の成立",
+   "status": "根拠あり",
+   "note": "分裂の決着の書き方が資料ごとに違う（食い違いの節を参照）",
+   "quotes": [
+    {
+     "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+     "line": 236,
+     "text": "光玉が死去した後、「崇教局長」および「世界本山造営委員長」であった関口榮が「ヨのみ霊」を継承した岡田恵珠を訴えた裁判。",
+     "mark": "〔まとめ〕"
+    },
+    {
+     "file": "kokugakuin-eos-9790.md",
+     "line": 79,
+     "text": "When Okada Kōtama died in 1974 a succession dispute arose between Sekiguchi Sakae (1909-) and Okada Keishu (1929-).",
+     "ja": "1974年に岡田光玉が死去すると、関口榮（1909-）と岡田恵珠（1929-）の間で継承をめぐる争いが起きた。",
+     "mark": "〔まとめ〕"
+    }
+   ]
+  },
+  {
+   "claim": "3. 教え・実践：真光の業（手かざし）とお浄め",
+   "status": "根拠あり",
+   "quotes": [
+    {
+     "file": "wikipedia-ja-2026-sukyo-mahikari.md",
+     "line": 117,
+     "text": "「眞光の業」と呼ばれる手かざしで魂を浄めることで人生の目的「健」「和」「富」の三つを揃えることが可能であるとする",
+     "mark": "〔まとめ〕"
+    },
+    {
+     "file": "young-1990-magic-and-morality.txt",
+     "line": 373,
+     "end": 374,
+     "text": "spirits already residing in one’s body can only be dis…lodged by undergoing the exorcism ritual called okiyome",
+     "ja": "すでに体に宿っている霊は、お浄めと呼ばれる祓いの儀礼を受けることでしか追い出せない。",
+     "mark": "〔論文〕"
+    },
+    {
+     "file": "mcveigh-1992-vitalistic-salvation.txt",
+     "line": 382,
+     "end": 384,
+     "text": "wearing a special amulet and receiving and radiating the…True Light during okiyome sessions in which spirits may manifest them…selves are the primary activities.",
+     "ja": "特別なお守りを身につけ、霊が現れることもあるお浄めの場で真光を受け、放つことが主な活動である。",
+     "mark": "〔論文〕"
+    }
+   ]
+  },
+  {
+   "claim": "4. 海外展開と摩擦",
+   "status": "一部のみ",
+   "note": "欧州（ベルギー・仏）と西アフリカの資料は取れた。ベルギー議会報告の原文と欧州議会の質問の原文は未取得",
+   "quotes": [
+    {
+     "file": "cornille-1991-phoenix-flies-west.txt",
+     "line": 124,
+     "end": 126,
+     "text": "The purification of Amsterdam was proclaimed to be the main mission of Mahikari in Europe",
+     "ja": "アムステルダムの浄化が、欧州における真光の主な使命だと宣言された。",
+     "mark": "〔論文〕"
+    },
+    {
+     "file": "religioscope-cahier-10.txt",
+     "line": 210,
+     "end": 211,
+     "text": "son exotisme apparent lui vaut d’être catégorisé comme « secte » ou « réseau de sorciers », selon les contextes.",
+     "ja": "その見かけの異国性ゆえに、文脈によって「セクト」あるいは「呪術師の網」と分類される。",
+     "lang": "fr",
+     "mark": "〔論文〕"
+    },
+    {
+     "file": "wikipedia-en-2026-sukyo-mahikari.md",
+     "line": 132,
+     "text": "ECHO confirmed that EU funds had been granted to restore the gardens of Sukyo Mahikari's EU headquarters",
+     "ja": "ECHO は、崇教真光の欧州本部の庭園修復に EU の資金が出されたことを認めた。",
+     "mark": "〔まとめ〕"
+    },
+    {
+     "file": "unseenjapan-not-all-harmony.md",
+     "line": 123,
+     "text": "In 2005, Sukyo Mahikari faced backlash over their substantial donation to the Hebrew University of Jerusalem’s Japanese Cultural Center.",
+     "ja": "2005年、崇教真光はエルサレム・ヘブライ大学の日本文化センターへの多額の寄付をめぐって反発を受けた。",
+     "mark": "〔まとめ〕"
+    }
+   ]
+  },
+  {
+   "claim": "5. 研究者による位置づけ",
+   "status": "根拠あり",
+   "quotes": [
+    {
+     "file": "broder-2008-mahikari-in-context.txt",
+     "line": 51,
+     "end": 54,
+     "text": "Academic writers, most notably Winston Davis (1980), have broadened what…is known concerning the origins of Mahikari by reporting that Okada had pre…viously been a member of Sekai Kyūseikyō",
+     "ja": "とくに Winston Davis（1980）らの研究者は、岡田がかつて世界救世教の信者だったことを報告し、真光の起源についての知見を広げた。",
+     "mark": "〔論文〕"
+    },
+    {
+     "file": "wikipedia-ja-2026-sukyo-mahikari.md",
+     "line": 246,
+     "text": "宗教学者の島田裕巳は、手かざしには組織的な活動が必要ないため共同体が形成される契機がなく",
+     "mark": "〔まとめ〕"
+    }
+   ]
+  },
+  {
+   "claim": "6. 原典（御聖言など）は公開されているか",
+   "status": "一部のみ",
+   "note": "御聖言の内容と版は論文に引かれているが、無料で読める本文は見つからなかった",
+   "quotes": [
+    {
+     "file": "broder-2008-mahikari-in-context.txt",
+     "line": 239,
+     "end": 241,
+     "text": "This first revelation, and fifty-one subsequent ones received between 1959 and 1967, are published in Goseigen 御聖言 (holy words), which contains over four hundred pages of text",
+     "ja": "この最初の啓示と、1959〜1967年に受けたその後の51の啓示は『御聖言』に収められ、400頁を超える。",
+     "mark": "〔論文〕"
+    }
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "分裂の決着（誰が訴え、どう終わったか）",
+   "quotes": [
+    {
+     "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+     "line": 237,
+     "text": "和解が成立",
+     "who": "日本語版 Wikipedia（真光系諸教団）"
+    },
+    {
+     "file": "kokugakuin-eos-9790.md",
+     "line": 79,
+     "text": "The courts ruled that Sekiguchi was the legal successor",
+     "ja": "裁判所は関口を法的な後継者と判断した",
+     "who": "國學院大學 Encyclopedia of Shinto"
+    },
+    {
+     "file": "wikipedia-en-2026-sukyo-mahikari.md",
+     "line": 128,
+     "text": "contested the appointment in an ultimately unsuccessful court case that lasted eight years",
+     "ja": "（岡田恵珠が）任命に異を唱え、8年続いた末に敗れた裁判",
+     "who": "英語版 Wikipedia"
+    }
+   ]
+  }
+ ],
+ "unreached": [
+  "ベルギー議会のセクト調査報告（1997）の原文 — 未検索・未取得",
+  "欧州議会の質問 E-4-1998-3269 と回答 — europarl.europa.eu が許可ホストに無く未取得",
+  "Davis『Dojo』(1980)・McVeigh 単著 (1997)・Louveau 博士論文 — 有料または未探索",
+  "御聖言・岡田光玉の著作の本文 — 無料公開は見つからず（国立国会図書館に書誌のみ）",
+  "1次真光裁判の判決・和解調書の一次資料 — 見つからず",
+  "WRSP の項目（wrldrels.org）— captcha で取れず",
+  "Lambertz（KU Leuven）のキンシャサ研究 — 接続が切られ取得失敗"
+ ]
+}

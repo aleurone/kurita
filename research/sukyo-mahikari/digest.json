@@ -1,0 +1,464 @@
+{
+ "title": "崇教真光",
+ "question": "崇教真光とはどういう宗教団体か。成り立ち・教え（真光の業）・組織と海外展開、研究者や外部からの論じられ方を原文でたどる。",
+ "stopped": "調査の論点の全部に原文の場所が付いた（1周目まで。論点4・6は一部のみ）",
+ "claims": [
+  {
+   "claim": "1. 知見はどこに集まっているか（媒体・言語圏）",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "2. 成り立ち：開祖の死後の分裂と崇教真光の成立",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "3. 教え・実践：真光の業（手かざし）とお浄め",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "4. 海外展開と摩擦",
+   "status": "一部のみ"
+  },
+  {
+   "claim": "5. 研究者による位置づけ",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "6. 原典（御聖言など）は公開されているか",
+   "status": "一部のみ"
+  }
+ ],
+ "levels": {
+  "lv1": {
+   "summary": [
+    {
+     "text": "崇教真光は、岡田光玉の教えを受け継ぐ「真光系」の教団の一つで、手かざしの「眞光の業」で魂を浄めると説いている。",
+     "quotes": [
+      {
+       "file": "wikipedia-ja-2026-sukyo-mahikari.md",
+       "line": 117,
+       "text": "「眞光の業」と呼ばれる手かざしで魂を浄めることで人生の目的「健」「和」「富」の三つを揃えることが可能であるとする"
+      }
+     ]
+    },
+    {
+     "text": "1974年に光玉が亡くなると、関口榮と岡田恵珠の間で後継をめぐる争いが起き、裁判になった。",
+     "quotes": [
+      {
+       "file": "kokugakuin-eos-9790.md",
+       "line": 79,
+       "text": "When Okada Kōtama died in 1974 a succession dispute arose between Sekiguchi Sakae (1909-) and Okada Keishu (1929-)."
+      },
+      {
+       "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+       "line": 236,
+       "text": "光玉が死去した後、「崇教局長」および「世界本山造営委員長」であった関口榮が「ヨのみ霊」を継承した岡田恵珠を訴えた裁判。"
+      }
+     ]
+    },
+    {
+     "text": "その後、ヨーロッパや西アフリカにも広がり、地域によっては「セクト」と見られることもある。",
+     "quotes": [
+      {
+       "file": "cornille-1991-phoenix-flies-west.txt",
+       "line": 124,
+       "end": 126,
+       "text": "The purification of Amsterdam was proclaimed to be the main mission of Mahikari in Europe"
+      },
+      {
+       "file": "religioscope-cahier-10.txt",
+       "line": 210,
+       "end": 211,
+       "text": "son exotisme apparent lui vaut d’être catégorisé comme « secte » ou « réseau de sorciers », selon les contextes."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "お浄め（okiyome）",
+     "sentences": [
+      {
+       "text": "お浄めは、体に宿った霊を追い出すための儀礼として研究者に説明されている。",
+       "quotes": [
+        {
+         "file": "young-1990-magic-and-morality.txt",
+         "line": 373,
+         "end": 374,
+         "text": "spirits already residing in one’s body can only be dis…lodged by undergoing the exorcism ritual called okiyome"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "term": "御聖言（Goseigen）",
+     "sentences": [
+      {
+       "text": "御聖言は、光玉が1959〜1967年に受けたとされる啓示を集めた本で、400頁を超える。",
+       "quotes": [
+        {
+         "file": "broder-2008-mahikari-in-context.txt",
+         "line": 239,
+         "end": 241,
+         "text": "This first revelation, and fifty-one subsequent ones received between 1959 and 1967, are published in Goseigen 御聖言 (holy words), which contains over four hundred pages of text"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "2. 成り立ち：開祖の死後の分裂と崇教真光の成立",
+     "sentences": [
+      {
+       "text": "成り立ちについて、日本語版 Wikipedia は関口が恵珠を訴えた裁判だと書いている。",
+       "quotes": [
+        {
+         "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+         "line": 236,
+         "text": "光玉が死去した後、「崇教局長」および「世界本山造営委員長」であった関口榮が「ヨのみ霊」を継承した岡田恵珠を訴えた裁判。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "5. 研究者による位置づけ",
+     "sentences": [
+      {
+       "text": "研究者 Davis は、光玉がもと世界救世教の信者だったことを報告した。",
+       "quotes": [
+        {
+         "file": "broder-2008-mahikari-in-context.txt",
+         "line": 51,
+         "end": 54,
+         "text": "Academic writers, most notably Winston Davis (1980), have broadened what…is known concerning the origins of Mahikari by reporting that Okada had pre…viously been a member of Sekai Kyūseikyō"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "崇教真光で中心となる実践は何と呼ばれるか？",
+     "answer": [
+      {
+       "text": "「眞光の業」と呼ばれる手かざし。",
+       "quotes": [
+        {
+         "file": "wikipedia-ja-2026-sukyo-mahikari.md",
+         "line": 117,
+         "text": "「眞光の業」と呼ばれる手かざしで魂を浄めることで人生の目的「健」「和」「富」の三つを揃えることが可能であるとする"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "q": "光玉の死後に争ったのは誰と誰か？",
+     "answer": [
+      {
+       "text": "関口榮と岡田恵珠。",
+       "quotes": [
+        {
+         "file": "kokugakuin-eos-9790.md",
+         "line": 79,
+         "text": "When Okada Kōtama died in 1974 a succession dispute arose between Sekiguchi Sakae (1909-) and Okada Keishu (1929-)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv2": {
+   "summary": [
+    {
+     "text": "McVeigh は、お守りを身につけることと、お浄めの場で真光を受け・放つことを主な活動として挙げている。",
+     "quotes": [
+      {
+       "file": "mcveigh-1992-vitalistic-salvation.txt",
+       "line": 382,
+       "end": 384,
+       "text": "wearing a special amulet and receiving and radiating the…True Light during okiyome sessions in which spirits may manifest them…selves are the primary activities."
+      }
+     ]
+    },
+    {
+     "text": "Broder によれば、Davis は真光の教えと実践が大本・世界救世教と多くを共有すると示した。",
+     "quotes": [
+      {
+       "file": "broder-2008-mahikari-in-context.txt",
+       "line": 51,
+       "end": 54,
+       "text": "Academic writers, most notably Winston Davis (1980), have broadened what…is known concerning the origins of Mahikari by reporting that Okada had pre…viously been a member of Sekai Kyūseikyō"
+      }
+     ]
+    },
+    {
+     "text": "欧州では、アムステルダムの浄化が使命とされ、ベルギーがその要とされたと Cornille は書いている。",
+     "quotes": [
+      {
+       "file": "cornille-1991-phoenix-flies-west.txt",
+       "line": 124,
+       "end": 126,
+       "text": "The purification of Amsterdam was proclaimed to be the main mission of Mahikari in Europe"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "世界救世教",
+     "sentences": [
+      {
+       "text": "世界救世教は、Davis が光玉の以前の所属として報告した教団である。",
+       "quotes": [
+        {
+         "file": "broder-2008-mahikari-in-context.txt",
+         "line": 51,
+         "end": 54,
+         "text": "Academic writers, most notably Winston Davis (1980), have broadened what…is known concerning the origins of Mahikari by reporting that Okada had pre…viously been a member of Sekai Kyūseikyō"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "4. 海外展開と摩擦",
+     "sentences": [
+      {
+       "text": "欧州では、ECHO が欧州本部の庭園修復に EU 資金を出したことを認めた、と英語版 Wikipedia は書いている。",
+       "quotes": [
+        {
+         "file": "wikipedia-en-2026-sukyo-mahikari.md",
+         "line": 132,
+         "text": "ECHO confirmed that EU funds had been granted to restore the gardens of Sukyo Mahikari's EU headquarters"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "McVeigh が挙げた主な活動は？",
+     "answer": [
+      {
+       "text": "お守りの着用と、お浄めの場で真光を受け・放つこと。",
+       "quotes": [
+        {
+         "file": "mcveigh-1992-vitalistic-salvation.txt",
+         "line": 382,
+         "end": 384,
+         "text": "wearing a special amulet and receiving and radiating the…True Light during okiyome sessions in which spirits may manifest them…selves are the primary activities."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "q": "Davis は真光の教えがどの教団と共通すると示したか？",
+     "answer": [
+      {
+       "text": "大本と世界救世教。",
+       "quotes": [
+        {
+         "file": "broder-2008-mahikari-in-context.txt",
+         "line": 51,
+         "end": 54,
+         "text": "Academic writers, most notably Winston Davis (1980), have broadened what…is known concerning the origins of Mahikari by reporting that Okada had pre…viously been a member of Sekai Kyūseikyō"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv3": {
+   "summary": [
+    {
+     "text": "分裂の決着は資料で食い違い、日本語版 Wikipedia は和解の成立を、Encyclopedia of Shinto は関口を法的後継者とした判断を書いている。",
+     "quotes": [
+      {
+       "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+       "line": 237,
+       "text": "和解が成立"
+      },
+      {
+       "file": "kokugakuin-eos-9790.md",
+       "line": 79,
+       "text": "The courts ruled that Sekiguchi was the legal successor"
+      }
+     ]
+    },
+    {
+     "text": "英語版 Wikipedia は逆に、恵珠が異を唱えて8年の裁判に敗れたと書いている。",
+     "quotes": [
+      {
+       "file": "wikipedia-en-2026-sukyo-mahikari.md",
+       "line": 128,
+       "text": "contested the appointment in an ultimately unsuccessful court case that lasted eight years"
+      }
+     ]
+    },
+    {
+     "text": "Swift は、英語の単著2冊・未公刊博士論文・仏語の長篇研究を先行研究として挙げている。",
+     "quotes": [
+      {
+       "file": "swift-2019-touching-conversion.txt",
+       "line": 477,
+       "end": 480,
+       "text": "It has been the subject of two monographs in English (Davis 1980; McVeigh 1997), an unpublished PhD dissertation (Miyanaga 1983), as well as – just recently – a full-length study in French (Louveau 2013)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "「セクト」分類",
+     "sentences": [
+      {
+       "text": "Louveau は、異国性ゆえに文脈によって「セクト」や「呪術師の網」と分類されると書いている。",
+       "quotes": [
+        {
+         "file": "religioscope-cahier-10.txt",
+         "line": 210,
+         "end": 211,
+         "text": "son exotisme apparent lui vaut d’être catégorisé comme « secte » ou « réseau de sorciers », selon les contextes."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "4. 海外展開と摩擦",
+     "sentences": [
+      {
+       "text": "Unseen Japan は、2005年のヘブライ大学への寄付が反発を受けたと報じている。",
+       "quotes": [
+        {
+         "file": "unseenjapan-not-all-harmony.md",
+         "line": 123,
+         "text": "In 2005, Sukyo Mahikari faced backlash over their substantial donation to the Hebrew University of Jerusalem’s Japanese Cultural Center."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "1. 知見はどこに集まっているか（媒体・言語圏）",
+     "sentences": [
+      {
+       "text": "日本語の研究としては、Knecht・畑中の論集（1993）があると Swift は挙げている。",
+       "quotes": [
+        {
+         "file": "swift-2019-touching-conversion.txt",
+         "line": 480,
+         "end": 481,
+         "text": "There is an edited volume of contributions in Japanese which covers…different aspects of the organization (Knecht and Hatanaka 1993)"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "分裂の決着について、資料はどう食い違うか？",
+     "answer": [
+      {
+       "text": "和解の成立とする記述と、裁判所が関口を後継者と判断したとする記述がある。",
+       "quotes": [
+        {
+         "file": "wikipedia-ja-2026-mahikari-shokyodan.md",
+         "line": 237,
+         "text": "和解が成立"
+        },
+        {
+         "file": "kokugakuin-eos-9790.md",
+         "line": 79,
+         "text": "The courts ruled that Sekiguchi was the legal successor"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "q": "仏語の長篇研究は誰のものか？",
+     "answer": [
+      {
+       "text": "Louveau（2013）。",
+       "quotes": [
+        {
+         "file": "swift-2019-touching-conversion.txt",
+         "line": 477,
+         "end": 480,
+         "text": "It has been the subject of two monographs in English (Davis 1980; McVeigh 1997), an unpublished PhD dissertation (Miyanaga 1983), as well as – just recently – a full-length study in French (Louveau 2013)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "people_places": [
+  {
+   "text": "学術の論文は Japanese Journal of Religious Studies（南山）に集まり、Young・Cornille・McVeigh・Broder が書いている。",
+   "quotes": [
+    {
+     "file": "young-1990-magic-and-morality.txt",
+     "line": 373,
+     "end": 374,
+     "text": "spirits already residing in one’s body can only be dis…lodged by undergoing the exorcism ritual called okiyome"
+    },
+    {
+     "file": "cornille-1991-phoenix-flies-west.txt",
+     "line": 124,
+     "end": 126,
+     "text": "The purification of Amsterdam was proclaimed to be the main mission of Mahikari in Europe"
+    },
+    {
+     "file": "mcveigh-1992-vitalistic-salvation.txt",
+     "line": 382,
+     "end": 384,
+     "text": "wearing a special amulet and receiving and radiating the…True Light during okiyome sessions in which spirits may manifest them…selves are the primary activities."
+    },
+    {
+     "file": "broder-2008-mahikari-in-context.txt",
+     "line": 239,
+     "end": 241,
+     "text": "This first revelation, and fifty-one subsequent ones received between 1959 and 1967, are published in Goseigen 御聖言 (holy words), which contains over four hundred pages of text"
+    }
+   ]
+  },
+  {
+   "text": "仏語圏では Louveau が西アフリカとフランスの真光を調べている。",
+   "quotes": [
+    {
+     "file": "religioscope-cahier-10.txt",
+     "line": 210,
+     "end": 211,
+     "text": "son exotisme apparent lui vaut d’être catégorisé comme « secte » ou « réseau de sorciers », selon les contextes."
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  "ベルギー議会のセクト調査報告（1997）の原文 — 未検索・未取得",
+  "欧州議会の質問 E-4-1998-3269 と回答 — europarl.europa.eu が許可ホストに無く未取得",
+  "Davis『Dojo』(1980)・McVeigh 単著 (1997)・Louveau 博士論文 — 有料または未探索",
+  "御聖言・岡田光玉の著作の本文 — 無料公開は見つからず（国立国会図書館に書誌のみ）",
+  "1次真光裁判の判決・和解調書の一次資料 — 見つからず",
+  "WRSP の項目（wrldrels.org）— captcha で取れず",
+  "Lambertz（KU Leuven）のキンシャサ研究 — 接続が切られ取得失敗"
+ ]
+}
